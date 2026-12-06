@@ -1,0 +1,6 @@
+{
+  "name": "How to Draw Manga — Inkline Studio Workbook",
+  "description": "Interactive 131-page print-ready 8.5 × 11 manga drawing workbook featuring 64 step-by-step lessons and interactive grid practice pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
